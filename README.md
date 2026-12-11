@@ -21,7 +21,6 @@ Assignment 3 - Multiple Student Records
 Assignment 4 - GitHub and Version Control
 Assignment 5 - AI Code Documentation
 Tools Used
-
 C Programming
 GCC Compiler
 Visual Studio Code
