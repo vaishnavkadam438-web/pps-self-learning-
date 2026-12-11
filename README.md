@@ -8,8 +8,8 @@ This repository contains my C programming assignments, debugging exercises, file
 
 Student Details
 
-Name: Vishal Bhauso Gavade
-Roll Number: 135
+Name: Vaishno Rajkumar Kadam 
+Roll Number: 130
 Course: Programming Through Problem Solving
 Branch: [CSE-AIML]
 Academic Year: 2026-2027
